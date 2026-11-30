@@ -1,0 +1,100 @@
+From a32ca80b30a71168f4704897c2f6e0219e51fe57 Mon Sep 17 00:00:00 2001
+From: mannsvijay <mannsvijay@users.noreply.github.com>
+Date: Mon, 30 Nov 2026 12:47:03 +0530
+Subject: [PATCH] Read and write files as UTF-8 on every platform
+
+Windows defaults to a legacy code page, so samples and cached LLM answers containing curly quotes failed to load. All file reads and writes now pass encoding='utf-8' explicitly.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01DRZ3tbtGgcDu9RCjZUx4ib
+---
+ concall/config.py          | 2 +-
+ concall/pipeline.py        | 6 +++---
+ concall/store.py           | 4 ++--
+ concall/summarize/cache.py | 6 +++---
+ tools/offline_samples.py   | 4 ++--
+ 5 files changed, 11 insertions(+), 11 deletions(-)
+
+diff --git a/concall/config.py b/concall/config.py
+index 879b16d..b02205a 100644
+--- a/concall/config.py
++++ b/concall/config.py
+@@ -57,7 +57,7 @@ class Settings:
+ def load_companies(path: Path) -> list[Company]:
+     if not path.exists():
+         return []
+-    raw = yaml.safe_load(path.read_text()) or {}
++    raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+     out = []
+     for c in raw.get("companies", []):
+         out.append(
+diff --git a/concall/pipeline.py b/concall/pipeline.py
+index 2fa4835..e3aa6d7 100644
+--- a/concall/pipeline.py
++++ b/concall/pipeline.py
+@@ -158,9 +158,9 @@ class Pipeline:
+                 **parts,
+             )
+             md = to_markdown(summary)
+-            (self.s.data_dir / "summaries" / f"{sid}.json").write_text(summary.model_dump_json(indent=2))
+-            (self.s.data_dir / "summaries" / f"{sid}.md").write_text(md)
+-            (self.s.data_dir / "transcripts" / f"{sid}.txt").write_text(transcript.text)
++            (self.s.data_dir / "summaries" / f"{sid}.json").write_text(summary.model_dump_json(indent=2), encoding="utf-8")
++            (self.s.data_dir / "summaries" / f"{sid}.md").write_text(md, encoding="utf-8")
++            (self.s.data_dir / "transcripts" / f"{sid}.txt").write_text(transcript.text, encoding="utf-8")
+             self.store.save_summary(summary, md)
+             self.store.add_document(sha, f.company_key, quarter, sid, transcript.text)
+             self.store.set_status(f.uid, "done", summary_id=sid)
+diff --git a/concall/store.py b/concall/store.py
+index f1f3cc0..cde20b2 100644
+--- a/concall/store.py
++++ b/concall/store.py
+@@ -144,8 +144,8 @@ class Store:
+             return 0
+         n = 0
+         for j in sorted(samples_dir.glob("*/summary.json")):
+-            s = ConcallSummary.model_validate_json(j.read_text())
+-            md = j.with_suffix(".md").read_text() if j.with_suffix(".md").exists() else ""
++            s = ConcallSummary.model_validate_json(j.read_text(encoding="utf-8"))
++            md = j.with_suffix(".md").read_text(encoding="utf-8") if j.with_suffix(".md").exists() else ""
+             self.save_summary(s, md)
+             n += 1
+         return n
+diff --git a/concall/summarize/cache.py b/concall/summarize/cache.py
+index ffdb597..2fd93d7 100644
+--- a/concall/summarize/cache.py
++++ b/concall/summarize/cache.py
+@@ -35,12 +35,12 @@ class CachedLLM:
+         key = self._key(system, user)
+         hit = self.dir / f"{key}.json"
+         if hit.exists():
+-            return parse_json_loose(hit.read_text())
++            return parse_json_loose(hit.read_text(encoding="utf-8"))
+         if self.inner is None:
+             pend = self.dir / "pending"
+             pend.mkdir(exist_ok=True)
+-            (pend / f"{key}.json").write_text(json.dumps({"key": key, "system": system, "user": user}, indent=1))
++            (pend / f"{key}.json").write_text(json.dumps({"key": key, "system": system, "user": user}, indent=1), encoding="utf-8")
+             raise PendingPrompt(key)
+         out = await self.inner.complete_json(system, user)
+-        hit.write_text(json.dumps(out, ensure_ascii=False, indent=1))
++        hit.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
+         return out
+diff --git a/tools/offline_samples.py b/tools/offline_samples.py
+index 5262a11..74ae7cd 100644
+--- a/tools/offline_samples.py
++++ b/tools/offline_samples.py
+@@ -49,8 +49,8 @@ async def run(items: list[tuple[str, Path, str | None]], model: str, chunk_token
+             summary.source, summary.source_url = "Company IR", src_url
+             md = to_markdown(summary)
+             store.save_summary(summary, md)
+-            (s.data_dir / "summaries" / f"{summary.id}.json").write_text(summary.model_dump_json(indent=2))
+-            (s.data_dir / "summaries" / f"{summary.id}.md").write_text(md)
++            (s.data_dir / "summaries" / f"{summary.id}.json").write_text(summary.model_dump_json(indent=2), encoding="utf-8")
++            (s.data_dir / "summaries" / f"{summary.id}.md").write_text(md, encoding="utf-8")
+         if summary:
+             done.append(summary.id)
+             raw_dir = s.data_dir / "samples_raw"
+-- 
+2.43.0
+
