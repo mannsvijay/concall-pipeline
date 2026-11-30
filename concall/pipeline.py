@@ -158,9 +158,9 @@ class Pipeline:
                 **parts,
             )
             md = to_markdown(summary)
-            (self.s.data_dir / "summaries" / f"{sid}.json").write_text(summary.model_dump_json(indent=2))
-            (self.s.data_dir / "summaries" / f"{sid}.md").write_text(md)
-            (self.s.data_dir / "transcripts" / f"{sid}.txt").write_text(transcript.text)
+            (self.s.data_dir / "summaries" / f"{sid}.json").write_text(summary.model_dump_json(indent=2), encoding="utf-8")
+            (self.s.data_dir / "summaries" / f"{sid}.md").write_text(md, encoding="utf-8")
+            (self.s.data_dir / "transcripts" / f"{sid}.txt").write_text(transcript.text, encoding="utf-8")
             self.store.save_summary(summary, md)
             self.store.add_document(sha, f.company_key, quarter, sid, transcript.text)
             self.store.set_status(f.uid, "done", summary_id=sid)

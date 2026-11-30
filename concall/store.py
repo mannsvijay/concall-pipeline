@@ -144,8 +144,8 @@ class Store:
             return 0
         n = 0
         for j in sorted(samples_dir.glob("*/summary.json")):
-            s = ConcallSummary.model_validate_json(j.read_text())
-            md = j.with_suffix(".md").read_text() if j.with_suffix(".md").exists() else ""
+            s = ConcallSummary.model_validate_json(j.read_text(encoding="utf-8"))
+            md = j.with_suffix(".md").read_text(encoding="utf-8") if j.with_suffix(".md").exists() else ""
             self.save_summary(s, md)
             n += 1
         return n

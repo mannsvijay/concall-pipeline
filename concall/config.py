@@ -57,7 +57,7 @@ class Settings:
 def load_companies(path: Path) -> list[Company]:
     if not path.exists():
         return []
-    raw = yaml.safe_load(path.read_text()) or {}
+    raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
     out = []
     for c in raw.get("companies", []):
         out.append(

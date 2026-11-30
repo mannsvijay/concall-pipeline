@@ -35,12 +35,12 @@ class CachedLLM:
         key = self._key(system, user)
         hit = self.dir / f"{key}.json"
         if hit.exists():
-            return parse_json_loose(hit.read_text())
+            return parse_json_loose(hit.read_text(encoding="utf-8"))
         if self.inner is None:
             pend = self.dir / "pending"
             pend.mkdir(exist_ok=True)
-            (pend / f"{key}.json").write_text(json.dumps({"key": key, "system": system, "user": user}, indent=1))
+            (pend / f"{key}.json").write_text(json.dumps({"key": key, "system": system, "user": user}, indent=1), encoding="utf-8")
             raise PendingPrompt(key)
         out = await self.inner.complete_json(system, user)
-        hit.write_text(json.dumps(out, ensure_ascii=False, indent=1))
+        hit.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
         return out

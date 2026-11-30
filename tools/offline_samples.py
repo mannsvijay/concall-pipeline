@@ -49,8 +49,8 @@ async def run(items: list[tuple[str, Path, str | None]], model: str, chunk_token
             summary.source, summary.source_url = "Company IR", src_url
             md = to_markdown(summary)
             store.save_summary(summary, md)
-            (s.data_dir / "summaries" / f"{summary.id}.json").write_text(summary.model_dump_json(indent=2))
-            (s.data_dir / "summaries" / f"{summary.id}.md").write_text(md)
+            (s.data_dir / "summaries" / f"{summary.id}.json").write_text(summary.model_dump_json(indent=2), encoding="utf-8")
+            (s.data_dir / "summaries" / f"{summary.id}.md").write_text(md, encoding="utf-8")
         if summary:
             done.append(summary.id)
             raw_dir = s.data_dir / "samples_raw"
