@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Concall Pipeline</title>
+<style>
+  :root { --bg:#f7f7f5; --panel:#fff; --ink:#1d1d1f; --muted:#6b6b70; --line:#e4e4e0; --accent:#0b6e4f; --warn:#b45309; --bad:#b91c1c; }
+  * { box-sizing: border-box; }
+  body { margin:0; font:14px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+  header { display:flex; align-items:center; gap:16px; padding:12px 20px; border-bottom:1px solid var(--line); background:var(--panel); position:sticky; top:0; z-index:2; }
+  header h1 { font-size:16px; margin:0; }
+  .pill { font-size:12px; padding:2px 8px; border-radius:999px; background:#eee; color:var(--muted); }
+  .pill.ok { background:#e5f4ee; color:var(--accent); } .pill.bad { background:#fdecec; color:var(--bad); }
+  main { display:grid; grid-template-columns: 320px 1fr; height: calc(100vh - 53px); }
+  aside { border-right:1px solid var(--line); overflow:auto; background:var(--panel); }
+  aside h2 { font-size:11px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:16px 16px 6px; }
+  .item { padding:10px 16px; border-bottom:1px solid var(--line); cursor:pointer; }
+  .item:hover, .item.active { background:#f1f5f3; }
+  .item .t { font-weight:600; } .item .s { color:var(--muted); font-size:12px; }
+  .item.new { animation: flash 2s ease-out; }
+  @keyframes flash { from { background:#d9f2e6; } to { background:transparent; } }
+  .filing { padding:6px 16px; font-size:12px; border-bottom:1px dashed var(--line); }
+  .st { font-weight:600; } .st.done{color:var(--accent)} .st.failed{color:var(--bad)} .st.awaiting_transcript,.st.queued,.st.processing{color:var(--warn)}
+  section#detail { overflow:auto; padding:24px 32px 64px; }
+  .empty { color:var(--muted); margin-top:20vh; text-align:center; }
+  h2.co { margin:0 0 4px; font-size:22px; } .meta { color:var(--muted); margin-bottom:16px; }
+  .card { background:var(--panel); border:1px solid var(--line); border-radius:8px; padding:14px 18px; margin:14px 0; }
+  .card h3 { margin:0 0 8px; font-size:13px; text-transform:uppercase; letter-spacing:.05em; color:var(--muted); }
+  ul { margin:0; padding-left:18px; } li { margin:4px 0; }
+  details { margin:2px 0 6px; } summary { cursor:pointer; color:var(--muted); font-size:12px; }
+  blockquote { margin:4px 0; padding:4px 10px; border-left:3px solid var(--line); color:#444; font-size:13px; }
+  table { border-collapse:collapse; width:100%; } td,th { text-align:left; padding:6px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+  .tone { font-weight:600; } .foot { color:var(--muted); font-size:12px; margin-top:24px; }
+  #toast { position:fixed; right:20px; bottom:20px; background:var(--ink); color:#fff; padding:10px 14px; border-radius:8px; opacity:0; transition:opacity .3s; }
+  a { color: var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Concall Pipeline</h1>
+  <span id="ws" class="pill">connecting…</span>
+  <span id="nse" class="pill">NSE</span>
+  <span id="bse" class="pill">BSE</span>
+  <span id="llm" class="pill">LLM</span>
+  <span style="flex:1"></span>
+  <a href="/docs" target="_blank">API</a>
+</header>
+<main>
+  <aside>
+    <h2>Summaries</h2>
+    <div id="list"><div class="filing">No summaries yet. They appear here as soon as they're ready.</div></div>
+    <h2>Recent filings</h2>
+    <div id="filings"></div>
+  </aside>
+  <section id="detail"><div class="empty">Select a company to read its call summary.</div></section>
+</main>
+<div id="toast"></div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+let current = null;
+
+function toast(msg) { const t = $("#toast"); t.textContent = msg; t.style.opacity = 1; setTimeout(() => t.style.opacity = 0, 3500); }
+
+async function loadList(highlight) {
+  const rows = await (await fetch("/api/summaries")).json();
+  if (!rows.length) return;
+  $("#list").innerHTML = rows.map(r => `
+    <div class="item ${r.id === current ? "active" : ""} ${r.id === highlight ? "new" : ""}" data-id="${esc(r.id)}">
+      <div class="t">${esc(r.company)} <span class="s">${esc(r.quarter || "")}</span></div>
+      <div class="s">${esc(r.sector || "")} · ${esc(r.call_date || "")} · ${esc(r.source)} · tone ${esc(r.sentiment?.label || "?")}</div>
+    </div>`).join("");
+  document.querySelectorAll(".item").forEach(el => el.onclick = () => show(el.dataset.id));
+  if (!current) show(rows[0].id);   // open the latest summary by default
+}
+
+async function loadFilings() {
+  const rows = await (await fetch("/api/filings?limit=40")).json();
+  $("#filings").innerHTML = rows.map(r => `
+    <div class="filing"><span class="st ${esc(r.status)}">${esc(r.status)}</span> · ${esc(r.source)} · ${esc(r.company_name || r.company_key)}
+      <div class="s" title="${esc(r.error || "")}">${esc((r.headline || "").slice(0, 90))}</div></div>`).join("") || '<div class="filing">Nothing yet.</div>';
+}
+
+async function loadHealth() {
+  try {
+    const h = await (await fetch("/api/health")).json();
+    for (const src of ["NSE", "BSE"]) {
+      const el = $("#" + src.toLowerCase()), s = (h.sources || {})[src];
+      if (!s) { el.className = "pill"; el.textContent = src + " off"; continue; }
+      el.className = "pill " + (s.ok === false ? "bad" : s.ok ? "ok" : "");
+      el.textContent = src + (s.ok === false ? " error" : s.last_poll ? " ✓ " + s.last_poll.slice(11, 19) : " …");
+      el.title = s.error || "";
+    }
+    $("#llm").className = "pill " + (h.llm ? "ok" : "bad"); $("#llm").textContent = h.llm ? "LLM ready" : "LLM not configured";
+  } catch (e) {}
+}
+
+const ev = list => list?.length ? `<details><summary>source</summary>${list.map(e => `<blockquote>“${esc(e.quote)}”${e.speaker ? " — " + esc(e.speaker) : ""}</blockquote>`).join("")}</details>` : "";
+const claims = (title, list) => `<div class="card"><h3>${title}</h3>${list?.length ? "<ul>" + list.map(c => `<li>${esc(c.text)}${ev(c.evidence)}</li>`).join("") + "</ul>" : "<i>Nothing on this in the call.</i>"}</div>`;
+
+async function show(id) {
+  current = id;
+  document.querySelectorAll(".item").forEach(el => el.classList.toggle("active", el.dataset.id === id));
+  const s = await (await fetch("/api/summaries/" + encodeURIComponent(id))).json();
+  const p = s.pipeline || {};
+  $("#detail").innerHTML = `
+    <h2 class="co">${esc(s.company)} — ${esc(s.quarter || "")}</h2>
+    <div class="meta">${esc(s.call_date || "")} · ${s.source_url ? `<a href="${esc(s.source_url)}" target="_blank">${esc(s.source)} filing</a>` : esc(s.source)}
+      ${(s.also_filed_on || []).map(x => ` · <a href="${esc(x.url)}" target="_blank">also on ${esc(x.source)}</a>`).join("")}
+      · <span class="tone">tone: ${esc(s.sentiment?.label)} (${(s.sentiment?.score ?? 0).toFixed(2)})</span>
+      · <a href="/api/summaries/${encodeURIComponent(id)}" target="_blank">JSON</a> · <a href="/api/summaries/${encodeURIComponent(id)}/markdown" target="_blank">Markdown</a></div>
+    <div class="card"><h3>TL;DR</h3><ul>${(s.tldr || []).map(c => `<li><b>${esc(c.text)}</b>${ev(c.evidence)}</li>`).join("")}</ul></div>
+    ${claims("Management commentary", s.management_commentary)}
+    ${claims("Guidance / outlook", s.guidance)}
+    <div class="card"><h3>Segment performance</h3>${s.segment_performance?.length ? "<ul>" + s.segment_performance.map(x => `<li><b>${esc(x.segment)}:</b> ${esc(x.notes)}${ev(x.evidence)}</li>`).join("") + "</ul>" : "<i>Nothing on this in the call.</i>"}</div>
+    <div class="card"><h3>Key numbers</h3>${s.key_metrics?.length ? `<table><tr><th>Metric</th><th>Value</th><th>Period</th><th>Context</th></tr>${s.key_metrics.map(m => `<tr><td>${esc(m.metric)}</td><td><b>${esc(m.value)}</b></td><td>${esc(m.period || "")}</td><td>${esc(m.context || "")}${ev(m.evidence)}</td></tr>`).join("")}</table>` : "<i>No figures called out.</i>"}</div>
+    <div class="card"><h3>Notable Q&amp;A</h3>${(s.notable_qa || []).map(q => `<p><b>Q${q.asked_by ? " (" + esc(q.asked_by) + ")" : ""}:</b> ${esc(q.question)}<br><b>A${q.answered_by ? " — " + esc(q.answered_by) : ""}:</b> ${esc(q.answer)}</p>${ev(q.evidence)}`).join("") || "<i>No Q&amp;A captured.</i>"}</div>
+    ${claims("Risks / concerns", s.risks)}
+    <div class="foot">${esc(p.model)} · ${p.pages} pages · ${p.chunks} chunks · ${p.notes_extracted} grounded notes · ${p.notes_dropped_ungrounded} notes + ${p.claims_dropped_ungrounded} claims dropped as unverifiable${p.ocr_used ? " · OCR" : ""} · ${p.seconds}s</div>`;
+}
+
+function connect() {
+  const ws = new WebSocket((location.protocol === "https:" ? "wss://" : "ws://") + location.host + "/ws");
+  ws.onopen = () => { $("#ws").className = "pill ok"; $("#ws").textContent = "live"; };
+  ws.onclose = () => { $("#ws").className = "pill bad"; $("#ws").textContent = "reconnecting…"; setTimeout(connect, 2000); };
+  ws.onmessage = m => {
+    const e = JSON.parse(m.data);
+    if (e.type === "summary.created") { toast("New summary: " + e.data.company + " " + (e.data.quarter || "")); loadList(e.data.id); }
+    if (e.type.startsWith("filing.")) loadFilings();
+    if (e.type === "filing.detected") toast("Transcript detected: " + (e.data.company_name || e.data.company_key));
+  };
+}
+loadList(); loadFilings(); loadHealth(); connect();
+setInterval(loadHealth, 15000); setInterval(loadFilings, 30000);
+</script>
+</body>
+</html>
