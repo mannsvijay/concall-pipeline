@@ -1,0 +1,68 @@
+{
+ "tldr": [
+  {"text": "FY27 revenue growth guidance cut to 1% to 2% in constant currency after a soft Q2 (revenue $5,145 mn, +1.5% YoY in constant currency); operating margin guidance held at 20% to 22%.", "sources": ["n20", "n21", "n1"]},
+  {"text": "AI is the bright spot: AI revenue reached 10.5% of revenue, growing 29% QoQ, up from 8.2% last quarter.", "sources": ["n2", "n35"]},
+  {"text": "Large deals of $5.2 bn (62% net new), including a net-new seven-year mega deal worth over $2 bn that should add over 1% to growth in FY28.", "sources": ["n3", "n36", "n22"]},
+  {"text": "The shortfall came from softer volumes and price increases that didn't materialise amid high competitive intensity, as AI productivity benefits are passed to clients.", "sources": ["n37", "n41", "n16"]},
+  {"text": "Cash generation stayed strong: operating margin 21%, free cash flow $928 mn (113% of net profit), and the interim dividend raised 13% to 26 per share.", "sources": ["n5", "n6", "n13"]}
+ ],
+ "management_commentary": [
+  {"text": "Revenue growth was below expectations, with cautious client spending (geopolitics, inflation, shifting tech priorities) tempering the usual Q2 seasonality.", "sources": ["n37", "n38"]},
+  {"text": "Infosys says it remains the preferred AI strategy and deployment partner for top clients; AI now forms part of almost every large transaction.", "sources": ["n39", "n69"]},
+  {"text": "AI revenue is new revenue that management expects to offset AI-driven deflation in the legacy book; that deflation is seen as finite, while AI growth is secular.", "sources": ["n67", "n68"]},
+  {"text": "Pricing pressure is broad-based as AI productivity is passed on; some peers price more aggressively on multi-year assumptions, while Infosys stays disciplined.", "sources": ["n41", "n73"]},
+  {"text": "Margins on the large and mega deals signed, and those in the pipeline, are similar to past deals.", "sources": ["n66"]},
+  {"text": "Hi-Tech weakness is mostly one US client; strength is broad across financial services, energy utilities, parts of manufacturing and healthcare.", "sources": ["n42"]},
+  {"text": "Deal-to-revenue conversion is stable, and parts of the portfolio have already absorbed AI productivity impacts.", "sources": ["n74"]},
+  {"text": "Infosys sees a $300 bn addressable AI market across six areas, served through Topaz Fabric with 15 foundation models.", "sources": ["n71", "n70"]}
+ ],
+ "guidance": [
+  {"text": "FY27 revenue growth of 1% to 2% YoY in constant currency; the low end assumes further macro deterioration and the high end an improvement.", "sources": ["n20", "n24"]},
+  {"text": "FY27 operating margin of 20% to 22%; H2 headwinds from compensation hikes, soft seasonality, AI productivity sharing and large-deal ramp-ups, partly offset by Project Maximus.", "sources": ["n21", "n23"]},
+  {"text": "Financial Services and EURS are expected to grow faster than the company average.", "sources": ["n24"]},
+  {"text": "The net-new mega deal is expected to contribute over 1% growth in FY28; most of the impact from the European manufacturing client comes in Q4.", "sources": ["n22", "n58"]},
+  {"text": "Management is positive on next year, citing AI momentum, the mega deal and the pipeline.", "sources": ["n26", "n59"]},
+  {"text": "FY27 effective tax rate of 29% to 30%; fresher hiring of about 20,000, with about 13,000 hired in H1.", "sources": ["n25", "n27"]}
+ ],
+ "segment_performance": [
+  {"segment": "Financial Services", "notes": "More than $3.5 bn of large-deal signings in Q2, with momentum across banks, cards and payments, and capital markets; mortgage may slow.", "sources": ["n44"]},
+  {"segment": "EURS", "notes": "Stable demand concentrated on targeted, high-impact programs; the large-deal pipeline has grown significantly.", "sources": ["n46"]},
+  {"segment": "Manufacturing", "notes": "Near-term pressure, including lower revenue from a large client; macro factors are extending decision cycles.", "sources": ["n45"]},
+  {"segment": "Retail", "notes": "Hit by lower third-party revenues and soft consumer demand, causing ramp-downs at some clients.", "sources": ["n47"]},
+  {"segment": "Communications", "notes": "Challenging demand; AI productivity expectations are pressuring pricing and the delivery model.", "sources": ["n48"]},
+  {"segment": "Hi-Tech", "notes": "Lower third-party revenues and reduced spend at a few large clients because of budget cuts.", "sources": ["n49"]}
+ ],
+ "key_metrics": [
+  {"metric": "Revenue", "value": "$5,145 mn", "period": "Q2 FY27", "context": "+1.2% QoQ and +1.5% YoY in constant currency", "sources": ["n1"]},
+  {"metric": "AI revenue share", "value": "10.5%", "period": "Q2 FY27", "context": "Up from 8.2%; +29% QoQ", "sources": ["n2"]},
+  {"metric": "Large deal TCV", "value": "$5.2 bn, 62% net new", "period": "Q2 FY27", "context": "19 deals; second highest quarterly TCV in five years", "sources": ["n3"]},
+  {"metric": "H1 large deal TCV", "value": "$8.8 bn", "period": "H1 FY27", "context": "+28% YoY", "sources": ["n4"]},
+  {"metric": "Operating margin", "value": "21%", "period": "Q2 FY27", "context": "Down 0.1% QoQ", "sources": ["n5"]},
+  {"metric": "Free cash flow", "value": "$928 mn", "period": "Q2 FY27", "context": "113% of net profit", "sources": ["n6"]},
+  {"metric": "EPS", "value": "19.32, +8.7% YoY", "period": "Q2 FY27", "context": "H1 EPS 38.51, +11.7%", "sources": ["n12"]},
+  {"metric": "Interim dividend", "value": "26 per share, +13%", "period": "FY27", "context": "vs last year", "sources": ["n13"]},
+  {"metric": "Utilization incl. trainees", "value": "85.4%", "period": "Q2 FY27", "context": "Excluding trainees 81.9%", "sources": ["n7"]},
+  {"metric": "Attrition", "value": "12.7%", "period": "Q2 FY27", "context": "vs 13% previous quarter", "sources": ["n8"]},
+  {"metric": "Net headcount addition", "value": "about 4,400", "period": "Q2 FY27", "context": null, "sources": ["n9"]},
+  {"metric": "DSO", "value": "64 days", "period": "Q2 FY27", "context": "Down 7 days YoY", "sources": ["n10"]},
+  {"metric": "Cash and equivalents", "value": "$4.7 bn", "period": "Q2 FY27", "context": "Debt-free balance sheet", "sources": ["n11"]},
+  {"metric": "Offshoring + exited deal impact", "value": "1.8% to 2%", "period": "FY27", "context": "Combined drag on full-year growth", "sources": ["n51"]}
+ ],
+ "notable_qa": [
+  {"question": "What changed most in the guidance cut?", "answer": "Expected price increases did not materialise because of competitive intensity, volume growth was softer, and discretionary spend slowed in Retail and Hi-Tech.", "asked_by": "Bryan Bergin (TD Cowen)", "answered_by": "Jayesh Sanghrajka", "sources": ["n16"]},
+  {"question": "Is pricing pressure broad-based, and what is assumed for H2?", "answer": "Yes, it comes across clients and industries as AI productivity is passed on; the low end assumes similar to slightly worse pricing, the high end an improvement.", "asked_by": "Ankur Rudra (JPMorgan)", "answered_by": "Salil Parekh / Jayesh Sanghrajka", "sources": ["n19"]},
+  {"question": "Can AI revenue growth eventually offset deflation in the legacy book?", "answer": "Yes, that is how management sees it: AI revenue is new and growing strongly, while productivity deflation is finite.", "asked_by": "Vibhor Singhal (Nuvama Institutional Equities)", "answered_by": "Salil Parekh", "sources": ["n54"]},
+  {"question": "Will the net-new mega deal dilute margins during ramp-up?", "answer": "No real margin impact from the transition this year; some people takeover but no asset takeover.", "asked_by": "Surendra Goyal (Citi)", "answered_by": "Salil Parekh / Jayesh Sanghrajka", "sources": ["n17"]},
+  {"question": "Why are Infosys results weaker than peers such as Accenture?", "answer": "Infosys has had consistent, if low, organic growth every year; higher offshoring and walking away from uneconomic deals also weighed.", "asked_by": "Keith Bachman (BMO & Company)", "answered_by": "Salil Parekh / Jayesh Sanghrajka", "sources": ["n56"]},
+  {"question": "Is AI making clients insource more work?", "answer": "No pattern of more insourcing because of AI; some clients want Infosys to take on work they used to do internally.", "asked_by": "Keith Bachman (BMO & Company)", "answered_by": "Salil Parekh", "sources": ["n57"]}
+ ],
+ "risks": [
+  {"text": "Pricing pressure from competitive intensity and passing on AI-led productivity, including peers pricing aggressively on long-dated assumptions.", "sources": ["n28", "n61"]},
+  {"text": "H2 margin headwinds: an acquisition weighs about 50 bps on full-year margins, plus amortisation and compensation hikes effective October '26 and January '27.", "sources": ["n31", "n40"]},
+  {"text": "H2 is seasonally weaker, with furloughs and fewer working days.", "sources": ["n29"]},
+  {"text": "Macro and geopolitical uncertainty (Middle East conflict, inflation, tariffs) is extending decision cycles.", "sources": ["n30"]},
+  {"text": "The European manufacturing client ramp-down hits mostly in Q4 and may carry into next year.", "sources": ["n62"]},
+  {"text": "Legacy contracts not yet renewed still face AI productivity pass-through; mortgage may slow on rate-hike expectations.", "sources": ["n63", "n32"]}
+ ],
+ "sentiment": {"score": 0.1, "label": "neutral", "rationale": "Cautious on near-term revenue, with growth missing internal expectations and guidance cut, but strongly confident on AI positioning and the deal pipeline as a base for future growth.", "sources": ["n33", "n34", "n64"]}
+}

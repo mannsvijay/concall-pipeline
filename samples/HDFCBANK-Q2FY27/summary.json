@@ -1,0 +1,752 @@
+{
+  "id": "HDFCBANK-Q2FY27",
+  "company": "HDFC Bank Ltd",
+  "company_key": "HDFCBANK",
+  "sector": "Banking",
+  "scrip_code": "500180",
+  "nse_symbol": "HDFCBANK",
+  "quarter": "Q2 FY27",
+  "call_date": "2026-10-17",
+  "source": "Company IR",
+  "source_url": "https://www.hdfc.bank.in/about-us/investor-relations/financial-results",
+  "also_filed_on": [],
+  "tldr": [
+    {
+      "text": "Balance sheet momentum: deposits +18.8% YoY (4 pp from the special FCNR window), AUM +15.3%, and retail disbursements above Rs 90,000 crores vs Rs 76,000 crores in Q1.",
+      "evidence": [
+        {
+          "quote": "Deposits increased 18.8% year-on-year on a reported basis, including a 4 percentage point lift from special FCNR (B) window.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "Total AUM grew 15.3% yearon-year, including a 1.9% impact of FCNR (B) leverage",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "has crossed Rs 90,000 crores during Q2 FY27 as against Rs 76,000 crores in Q1 of this year",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "NIM fell to 3.32, but management says margins have bottomed and should trend upward from next quarter as about 70% floating loans reprice after the October rate hike.",
+      "evidence": [
+        {
+          "quote": "margins are down to 3.32",
+          "speaker": "Kunal Shah"
+        },
+        {
+          "quote": "The trajectory will be upward from the next quarter onwards.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "the floating rate book is approximately 70% of the total book. And so, the 25 basis points change that has happened in October should largely be factored in by December",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "text": "Asset quality stays pristine: GNPA 1.11% (13 bps lower YoY), credit cost 44 bps, ROA 1.8%; PAT growth about 12.7% excluding trading gains.",
+      "evidence": [
+        {
+          "quote": "Our asset quality remains pristine, with GNPA at 1.11%, 13 basis points lower than yearon-year.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "Credit costs remain low at 44 basis points, the risk weights to total assets at 69%.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "translated to ROA of 1.8%",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "which is a growth of 12.7% approximately if you exclude the trading gains",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "LCR at 113% is near the bottom of the 110-120 target band after one-off deposit outflows, so the retail liability franchise is the key watch-point.",
+      "evidence": [
+        {
+          "quote": "So, at this level, now we're at 113%.",
+          "speaker": "Ankit Bihani"
+        },
+        {
+          "quote": "we would like to operate between 110 and 120, which we have told you over last few years, somewhere probably in the middle, 115",
+          "speaker": "Srinivasan Vaidyanathan"
+        },
+        {
+          "quote": "which necessitated the institution to take resort to some of the non-retail deposits which have a lesser LCR cover and which is the reason why you're not seeing commensurate improvement in the LCR ratios",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "Leadership transition: Anup Bagchi takes over from Sashidhar Jagdishan and will present his strategy in about a month; Deputy MD Kaizad Bharucha retires early by December.",
+      "evidence": [
+        {
+          "quote": "I will soon present a perspective on growth, margins, quality and productivity built on disciplined capital deployment and a strong execution culture grounded in governance, excellence and trust.",
+          "speaker": "Anup Bagchi"
+        },
+        {
+          "quote": "he will probably talk to you all in about a month's time to both the sell and buyside analysts",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "our dear colleague, Kaizad, has requested for an early retirement by end of December",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    }
+  ],
+  "management_commentary": [
+    {
+      "text": "Macro backdrop better than expected, with Q2 FY27 GDP growth beating expectations and robust retail consumption.",
+      "evidence": [
+        {
+          "quote": "The GDP growth in Q2 FY27 has been better than anticipated and high performance indicators such as industrial production, strong e-way bill, cargo activity, credit growth reflects sustained momentum.",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "Liability franchise building: about 1.7 million new liability relationships in Q2, 25% more than Q1; retail CASA growth improved to about 11.2% YoY from 9% a year ago.",
+      "evidence": [
+        {
+          "quote": "We added about 1.7 million liability relationships in the second quarter, which is 25% higher than Q1 and 33% higher than the fourth quarter of last year.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "retail CASA growth was about 11.2% year-on-year compared to 9% a year ago",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "Retail deposit share was masked by outflows of large inherited and leveraged FCNR deposits and some government/MSME deposits; the underlying momentum is described as encouraging.",
+      "evidence": [
+        {
+          "quote": "This quarter, we did have kind of an outflow of some of these large deposits in multiple such segments, which I've just alluded to, which is actually masking it.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "So underlying core momentum is very encouraging that should sort of reflect in a very strong momentum as we move forward.",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "Operating rigor cut service delivery turnaround times by 30%, and AI is being embedded in core operations (Edge Security, AI conversational banking, AI collections bot).",
+      "evidence": [
+        {
+          "quote": "while service delivery TATs have come down by 30% during the quarter",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "we are now bringing AI into the heart of how the bank operates",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "Growth mix is shifting to retail and MSME in a calibrated way, without exiting corporate relationships; ROA is comparable across wholesale and retail.",
+      "evidence": [
+        {
+          "quote": "we will take a calibrated approach in getting a little larger market share in those products whilst keeping our presence across each of our business segments that we operate in",
+          "speaker": "Kaizad Bharucha"
+        },
+        {
+          "quote": "Whether it is a wholesale segment or retail segment, the return on asset is very similar and comparable.",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "text": "Slippages are improving across most portfolios rather than from mix, and the credit environment remains benign.",
+      "evidence": [
+        {
+          "quote": "We are seeing better across most of these portfolios on the slippages, so it's not mix.",
+          "speaker": "Srinivasan Vaidyanathan"
+        },
+        {
+          "quote": "the credit environment has also been benign for a long time and continues to be benign",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "text": "Liquidity is described as extremely comfortable despite a low LCR, and deposit headroom remains in more than 54% of the 765 districts served.",
+      "evidence": [
+        {
+          "quote": "a low LCR does not mean a low liquidity. The liquidity is extremely comfortable.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "out of the 765 districts that we are in, more than 54% of the districts, significant opportunity exists because we are 2 to 3 percentage points lower than our average market share in those markets",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "text": "Time deposits had to replace about INR2.6 lakh crores of borrowing maturities of the erstwhile HDFC Limited, weighing on the CASA mix.",
+      "evidence": [
+        {
+          "quote": "we have had to substitute the borrowing maturities of the erstwhile HDFC Limited, which is almost nearing about INR2.6 lakh crores, which necessitated the institution to take more time deposits",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    }
+  ],
+  "guidance": [
+    {
+      "text": "Margins are at the bottom, with the trajectory upward from next quarter; net of the full-quarter FCNR cost, the outlook is neutral to positive.",
+      "evidence": [
+        {
+          "quote": "The trajectory will be upward from the next quarter onwards.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "we still think that there can be neutral to positive on the margin as we go forward",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "text": "The October 25 bps repo increase should largely be factored into the roughly 70% floating book by December.",
+      "evidence": [
+        {
+          "quote": "the floating rate book is approximately 70% of the total book. And so, the 25 basis points change that has happened in October should largely be factored in by December",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "text": "Retail back-book repricing (20% to 30% of the retail book runs off each year) supports margins as retail and MSME volumes grow.",
+      "evidence": [
+        {
+          "quote": "about 20% to 30% of the book runs off every year, you are seeing the back book effect play itself out",
+          "speaker": "Kaizad Bharucha"
+        }
+      ]
+    },
+    {
+      "text": "LCR is to be run between 110 and 120, and held around that level to keep growing.",
+      "evidence": [
+        {
+          "quote": "we would like to operate between 110 and 120, which we have told you over last few years, somewhere probably in the middle, 115",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "text": "The retail share of deposits is expected to rise as the branch network matures and non-deposit funding strategies are used.",
+      "evidence": [
+        {
+          "quote": "I think we probably will have the proportion of retail becoming larger and larger",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "Headcount stays flat with a shift to frontline roles, likely rising in three to four years.",
+      "evidence": [
+        {
+          "quote": "I would say that this would be the trajectory where it will remain flat and probably it will start to increase over maybe three, four years' time.",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "New leadership to set out a strategy for core liability momentum and the LCR glide path, with an analyst presentation in about a month.",
+      "evidence": [
+        {
+          "quote": "you will see a kind of a thought process in the near future from Anup and team on what they are planning to do in improving core liability momentum and the LCR glide path as well",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "he will probably talk to you all in about a month's time to both the sell and buyside analysts",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    }
+  ],
+  "segment_performance": [
+    {
+      "segment": "Retail assets",
+      "notes": "Disbursements crossed Rs 90,000 crore in Q2 FY27 vs Rs 76,000 crore in Q1; credit card issuances of 1.4 million, up nearly 19% QoQ.",
+      "evidence": [
+        {
+          "quote": "The pace of retail disbursements is accelerating and has crossed Rs 90,000 crores during Q2 FY27 as against Rs 76,000 crores in Q1 of this year.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "New credit card issuances at 1.4 million have grown by nearly 19% quarter-on-quarter",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "segment": "MSME / business banking",
+      "notes": "MSME EOP loan growth of 23.5% YoY (vs 17% to 18% in recent quarters); business banking +28% YoY, helped by Rs 41,000 crores of ECLGS 5.0 disbursals.",
+      "evidence": [
+        {
+          "quote": "September'26 EOP loan growth has grown 23.5% year-on-year compared to 17% to 18% year-on-year growth levels seen in the last few quarters.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "if I take just the business banking component, it has grown very handsomely at 28%",
+          "speaker": "Kaizad Bharucha"
+        },
+        {
+          "quote": "Our ECLGS disbursals of Rs 41,000 crores were highest across all banks",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "segment": "Corporate banking",
+      "notes": "+2.8% QoQ and about 16.4% YoY, slightly behind peers as the bank balances growth with returns.",
+      "evidence": [
+        {
+          "quote": "sequentially, the corporate bank has grown 2.8% in this quarter. Year-on-year, it is about 16.4%",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "segment": "Agriculture",
+      "notes": "Kharif sowing fell only about 1.5% or 2% despite a monsoon shortfall; agri gross NPA largely constant since June.",
+      "evidence": [
+        {
+          "quote": "the actual sowing, for the kharif season has more or less remained constant with a marginal decrease of about 1.5% or 2%",
+          "speaker": "Kaizad Bharucha"
+        }
+      ]
+    },
+    {
+      "segment": "Bancassurance",
+      "notes": "Draft insurance norms imply a high cut in commission rates; offsets could come from persistency, volumes and cost restructuring.",
+      "evidence": [
+        {
+          "quote": "in its current form, when you look at only the commission, it is pretty strong, pretty high impact",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "segment": "Priority sector lending",
+      "notes": "Aggregate PSL achievement about 50%, but short on the small and marginal farmer sub-target.",
+      "evidence": [
+        {
+          "quote": "our PSL achievement is at aggregate level, about 50% or so",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    }
+  ],
+  "key_metrics": [
+    {
+      "metric": "Deposit growth",
+      "value": "18.8% YoY",
+      "period": "Q2 FY27",
+      "context": "Includes a 4 percentage point lift from the special FCNR (B) window",
+      "evidence": [
+        {
+          "quote": "Deposits increased 18.8% year-on-year on a reported basis, including a 4 percentage point lift from special FCNR (B) window.",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "metric": "CASA growth",
+      "value": "about 10.8%",
+      "period": "Q2 FY27",
+      "context": "Retail CASA about 11.2% YoY",
+      "evidence": [
+        {
+          "quote": "CASA grew at about 10.8% on an overall basis",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "retail CASA growth was about 11.2% year-on-year compared to 9% a year ago",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "metric": "Total AUM growth",
+      "value": "15.3% YoY",
+      "period": "Q2 FY27",
+      "context": "Includes a 1.9% impact of FCNR (B) leverage",
+      "evidence": [
+        {
+          "quote": "Total AUM grew 15.3% yearon-year, including a 1.9% impact of FCNR (B) leverage",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "metric": "Retail disbursements",
+      "value": "over Rs 90,000 crores",
+      "period": "Q2 FY27",
+      "context": "vs Rs 76,000 crores in Q1",
+      "evidence": [
+        {
+          "quote": "has crossed Rs 90,000 crores during Q2 FY27 as against Rs 76,000 crores in Q1 of this year",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "metric": "Net interest margin",
+      "value": "3.32",
+      "period": "Q2 FY27",
+      "context": "Management says margins are at the bottom",
+      "evidence": [
+        {
+          "quote": "margins are down to 3.32",
+          "speaker": "Kunal Shah"
+        }
+      ]
+    },
+    {
+      "metric": "Cost of funds",
+      "value": "about 4.4%",
+      "period": "Q2 FY27",
+      "context": "Flat QoQ due to FCNR deposit mix",
+      "evidence": [
+        {
+          "quote": "our cost of funds is flat quarter-to-quarter, at about 4.4% last quarter to this quarter",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "metric": "Gross NPA",
+      "value": "1.11%",
+      "period": "Q2 FY27",
+      "context": "13 bps lower YoY",
+      "evidence": [
+        {
+          "quote": "Our asset quality remains pristine, with GNPA at 1.11%, 13 basis points lower than yearon-year.",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "metric": "Credit cost",
+      "value": "44 basis points",
+      "period": "Q2 FY27",
+      "context": "Risk weights to total assets at 69%",
+      "evidence": [
+        {
+          "quote": "Credit costs remain low at 44 basis points, the risk weights to total assets at 69%.",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "metric": "ROA",
+      "value": "1.8%",
+      "period": "Q2 FY27",
+      "context": "In the bank's long-run range",
+      "evidence": [
+        {
+          "quote": "translated to ROA of 1.8%",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "metric": "PAT growth ex trading gains",
+      "value": "approximately 12.7%",
+      "period": "Q2 FY27",
+      "context": "Excluding trading gains",
+      "evidence": [
+        {
+          "quote": "which is a growth of 12.7% approximately if you exclude the trading gains",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "metric": "LCR",
+      "value": "113%",
+      "period": "Q2 FY27",
+      "context": "Target range 110-120",
+      "evidence": [
+        {
+          "quote": "So, at this level, now we're at 113%.",
+          "speaker": "Ankit Bihani"
+        }
+      ]
+    },
+    {
+      "metric": "ECLGS 5.0 disbursals",
+      "value": "Rs 41,000 crores",
+      "period": "Q2 FY27",
+      "context": "Highest across all banks",
+      "evidence": [
+        {
+          "quote": "Our ECLGS disbursals of Rs 41,000 crores were highest across all banks",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "metric": "Floating-rate loans",
+      "value": "approximately 70%",
+      "period": null,
+      "context": "Share of total loan book",
+      "evidence": [
+        {
+          "quote": "the floating rate book is approximately 70% of the total book",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "metric": "Cost to assets",
+      "value": "about 1.74, 1.73",
+      "period": null,
+      "context": "Low relative to peers",
+      "evidence": [
+        {
+          "quote": "our cost to assets is at about 1.74, 1.73 thereabouts",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "metric": "Retail CASA ratio",
+      "value": "late 40s",
+      "period": null,
+      "context": "Stable over a long period",
+      "evidence": [
+        {
+          "quote": "And you look at the retail CASA ratio, it's a very healthy number. It is, you know, in the late 40s",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    }
+  ],
+  "notable_qa": [
+    {
+      "question": "How will margins move next quarter with the full-quarter FCNR cost?",
+      "answer": "Most of the floating book reprices for the October hike by December; net of the FCNR headwind, margins are neutral to positive and at the bottom.",
+      "asked_by": "Rikin Shah (IIFL Capital)",
+      "answered_by": "Srinivasan Vaidyanathan",
+      "evidence": [
+        {
+          "quote": "with full-quarter FCNR impact on your cost of funds, how do you think the margins move?",
+          "speaker": "Rikin Shah (IIFL Capital)"
+        },
+        {
+          "quote": "But from a trajectory point of view, I think that it is at the bottom.",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "question": "Why did margins fall as much as at peers growing corporate loans faster, and why are funding costs up?",
+      "answer": "Cost of funds stayed flat because the FCNR time-deposit mix offset back-book repricing; the retail back-book effect should show in coming quarters.",
+      "asked_by": "Kunal Shah (Citi)",
+      "answered_by": "Srinivasan Vaidyanathan / Kaizad Bharucha",
+      "evidence": [
+        {
+          "quote": "So, what is actually driving that cost further up?",
+          "speaker": "Kunal Shah (Citi)"
+        },
+        {
+          "quote": "It didn't because of the mix of the FCNR deposits that came in.",
+          "speaker": "Srinivasan Vaidyanathan / Kaizad Bharucha"
+        }
+      ]
+    },
+    {
+      "question": "When will the retail deposit share start rising again?",
+      "answer": "Maturing branch distribution will lift it; one-off outflows of large inherited and leveraged deposits masked momentum this quarter.",
+      "asked_by": "Mahrukh Adajania (Tara Capital Partners)",
+      "answered_by": "Sashidhar Jagdishan",
+      "evidence": [
+        {
+          "quote": "So when do you see the proportion of retail deposits inching up now?",
+          "speaker": "Mahrukh Adajania (Tara Capital Partners)"
+        },
+        {
+          "quote": "This quarter, we did have kind of an outflow of some of these large deposits in multiple such segments, which I've just alluded to, which is actually masking it.",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "question": "Will LCR at 113% constrain loan growth if deposits stay weak?",
+      "answer": "The bank needs to hold LCR around its target band to keep growing; the draft insurance commission cut is also a high impact in its current form.",
+      "asked_by": "Ankit Bihani (Nomura)",
+      "answered_by": "Srinivasan Vaidyanathan",
+      "evidence": [
+        {
+          "quote": "Will this become a constraint on your incremental loan growth going ahead if the deposit mobilization remains relatively weak?",
+          "speaker": "Ankit Bihani (Nomura)"
+        },
+        {
+          "quote": "Yes, we do need to keep that at that kind of a level for us to keep growing.",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "question": "Is the industry earning above its cost of equity at current spreads, given CASA never recovered?",
+      "answer": "For HDFC Bank the CASA opportunity is not capped, but household savings are shifting structurally and continuous balance-sheet adjustments may be needed.",
+      "asked_by": "Chintan (Autonomous)",
+      "answered_by": "Srinivasan Vaidyanathan / Sashidhar Jagdishan",
+      "evidence": [
+        {
+          "quote": "Do you think that on the current spreads that the industry is making, the industry is able to make an ROE above cost of equity",
+          "speaker": "Chintan (Autonomous)"
+        },
+        {
+          "quote": "the incremental accretion to low-cost current and savings accounts in the system is becoming smaller and smaller due to the fact that there is a structural shift that is happening in the household savings behavior",
+          "speaker": "Srinivasan Vaidyanathan / Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "question": "Is the drought affecting the agri or small-business books?",
+      "answer": "Sowing fell only marginally and agri gross NPA is largely constant since June; no deterioration seen.",
+      "asked_by": "Mahrukh Adajania (Tara Capital Partners)",
+      "answered_by": "Kaizad Bharucha",
+      "evidence": [
+        {
+          "quote": "There have been droughts. So any impact you see either on your small business loans or on your agri/agri-related loans from that?",
+          "speaker": "Mahrukh Adajania (Tara Capital Partners)"
+        },
+        {
+          "quote": "We've not seen any signs of concern or deterioration. It has held steady.",
+          "speaker": "Kaizad Bharucha"
+        }
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "text": "Margin pressure: asset repricing ran ahead of funding costs, and the full-quarter FCNR cost is a headwind next quarter.",
+      "evidence": [
+        {
+          "quote": "The full-quarter impact of the FCNR will be a headwind that will offset.",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "text": "LCR did not improve because one-off deposit outflows forced reliance on non-retail deposits with lower LCR cover.",
+      "evidence": [
+        {
+          "quote": "which necessitated the institution to take resort to some of the non-retail deposits which have a lesser LCR cover and which is the reason why you're not seeing commensurate improvement in the LCR ratios",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "Sometimes, of course, extraordinary one-off outflows may mask this underlying momentum.",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "A structural shift in household savings is shrinking low-cost CASA accretion across the system.",
+      "evidence": [
+        {
+          "quote": "structurally, I think this is going to be an issue in the system over a period of time",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "Draft insurance norms would significantly cut bancassurance commissions.",
+      "evidence": [
+        {
+          "quote": "the cut down in the commission rates is quite high",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    },
+    {
+      "text": "Leadership churn: new CEO plus the Deputy MD's early retirement by December.",
+      "evidence": [
+        {
+          "quote": "It's going to be a big loss to the institution",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    },
+    {
+      "text": "Monsoon shortfall is a watch-point for agri; corporate growth trails peers; small and marginal farmer PSL shortfall.",
+      "evidence": [
+        {
+          "quote": "we've had a shortfall in the monsoon, which has been also not very uniform given the peninsula as well as Northern India",
+          "speaker": "Kaizad Bharucha"
+        },
+        {
+          "quote": "Other players have been a couple of percentage more",
+          "speaker": "Kaizad Bharucha"
+        },
+        {
+          "quote": "we are short by a few percentage points",
+          "speaker": "Srinivasan Vaidyanathan"
+        }
+      ]
+    }
+  ],
+  "sentiment": {
+    "score": 0.3,
+    "label": "cautiously positive",
+    "rationale": {
+      "text": "Management calls underlying momentum encouraging and asset quality pristine, and sees margins at the bottom, but liability growth, LCR and a leadership transition are open questions.",
+      "evidence": [
+        {
+          "quote": "So underlying core momentum is very encouraging that should sort of reflect in a very strong momentum as we move forward.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "Our asset quality remains pristine",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "The trajectory will be upward from the next quarter onwards.",
+          "speaker": "Sashidhar Jagdishan"
+        },
+        {
+          "quote": "which necessitated the institution to take resort to some of the non-retail deposits which have a lesser LCR cover and which is the reason why you're not seeing commensurate improvement in the LCR ratios",
+          "speaker": "Sashidhar Jagdishan"
+        }
+      ]
+    }
+  },
+  "participants": [
+    "Srinivasan Vaidyanathan",
+    "Sashidhar Jagdishan",
+    "Anup Bagchi",
+    "Mahrukh Adajania",
+    "Kaizad Bharucha",
+    "Kunal Shah",
+    "Rikin Shah",
+    "Parag Thakkar",
+    "Piran Engineer",
+    "Chintan",
+    "Nitin Aggarwal",
+    "Ankit Bihani"
+  ],
+  "pipeline": {
+    "model": "claude-opus-5-5",
+    "chunks": 2,
+    "notes_extracted": 73,
+    "notes_dropped_ungrounded": 1,
+    "claims_dropped_ungrounded": 0,
+    "transcript_chars": 51026,
+    "pages": 16,
+    "ocr_used": false,
+    "processed_at": "2026-11-30T06:49:23.286192Z",
+    "seconds": 0.1
+  }
+}

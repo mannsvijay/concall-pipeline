@@ -1,0 +1,324 @@
+{
+ "commentary": [
+  {
+   "text": "AI revenue reached 10.5% of total revenue, growing 29% sequentially, up from 8.2% last quarter.",
+   "quote": "Our AI revenue was standout at 10.5% of our total revenue, growing 29% sequentially. Last quarter, it was at 8.2%.",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Signed two mega deals, one of them net new: over $2 bn with a large international company for seven years.",
+   "quote": "One of these mega deals was for over $2 bn with a large international company for a period of seven years and it is net new.",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Revenue growth was below expectations: volumes were softer and price increases lower than expected amid high competitive intensity.",
+   "quote": "Growth was below our expectations, volumes were softer and price increases were lower than anticipated amidst high competitive intensity.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "Client spending remains cautious because of geopolitical tensions, inflation and shifting technology priorities, which tempered usual Q2 seasonal growth.",
+   "quote": "Client spending remains cautious, reflecting geopolitical tensions, inflationary pressures and shifting technology priorities.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "Infosys says it remains the preferred AI strategy and deployment partner for top clients and continues to gain market share.",
+   "quote": "We remain the preferred AI strategy and deployment partner for our top clients.",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Compensation hikes for most employees are effective October '26, with the next phase in January '27.",
+   "quote": "we are rolling out compensation hikes to most of our employees effective October '26, with the next phase effective January '27",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "Pricing pressure is broad-based across clients, as AI productivity benefits are passed on; a small number of deals went beyond return thresholds.",
+   "quote": "On the ones that we are taking on, we see because of that productivity push, the pricing pressure coming through across in different clients across the industries.",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Hi-Tech weakness is mostly one US client; strength is broad across financial services, energy utilities, parts of manufacturing and healthcare.",
+   "quote": "And then we have Hi-Tech, which essentially, I would say, for the most part is focused on one client in the US.",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Cutting subcontractor costs by 1% adds about 15 bps to 20 bps of margin.",
+   "quote": "If you are able to bring the subcontractor down by 1%, we have stated in the past, it gives you around 15 bps to 20 bps on margin.",
+   "speaker": "Jayesh Sanghrajka"
+  }
+ ],
+ "guidance": [
+  {
+   "text": "FY27 revenue growth guidance revised to 1% to 2% YoY in constant currency.",
+   "quote": "our revenue growth guidance is 1% to 2% YoY in constant currency terms",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "FY27 operating margin guidance unchanged at 20% to 22%.",
+   "quote": "Our operating margin guidance remains the same at 20% to 22%.",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "The net-new mega deal is expected to contribute over 1% growth in FY28.",
+   "quote": "This deal is expected to contribute over 1% growth for the company in FY28.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "H2 margins face headwinds from compensation hikes, soft seasonality, sharing of AI productivity benefits and large-deal ramp-ups, partly offset by Project Maximus.",
+   "quote": "H2 margins will be impacted by compensation hikes, softer revenue seasonality, continued sharing of AI driven productivity benefits and ramp-up of large deals.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "The low end of guidance assumes further macro deterioration and the high end an improvement; FS and EURS are expected to grow faster than the company.",
+   "quote": "The lower end assumes further deterioration in macro while the upper end assumes improvement. FS and EURS are expected to grow higher than the company average.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "Effective tax rate for the year is expected at 29% to 30%.",
+   "quote": "We expect effective tax rate for the year to be in the range of 29% to 30%.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "Management expects the organic business to be in good shape next year, given AI momentum and the mega-deal win and pipeline.",
+   "quote": "we feel good that the organic business (Editor’s comment) will be in a good shape in next year",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Fresher hiring target is about 20,000 for FY27, with about 13,000 hired in H1.",
+   "quote": "We hired about 13,000 freshers in H1 in line with our target of approximately 20,000 for FY27.",
+   "speaker": "Jayesh Sanghrajka"
+  }
+ ],
+ "segments": [
+  {
+   "segment": "Financial Services",
+   "text": "Large-deal signings of more than $3.5 bn in Q2, with momentum across banks, cards and payments, and capital markets; mortgage may slow on rate-hike expectations.",
+   "quote": "We had robust large deal signings in Financial Services of more than $3.5 bn in Q2",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "segment": "Manufacturing",
+   "text": "Near-term pressure, including lower revenue from a large client; the Middle East conflict, inflation and tariffs are extending decision cycles.",
+   "quote": "Manufacturing continues to face near-term pressures, including lower revenue from a large client.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "segment": "EURS (Energy, Utilities, Resources, Services)",
+   "text": "Stable demand concentrated on targeted, high-impact programs; the large-deal pipeline has grown significantly.",
+   "quote": "EURS segment continues to see stable demand with client spending concentrated on targeted, high impact programs rather than broad based discretionary initiatives.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "segment": "Retail",
+   "text": "Sequential growth hit by lower third-party revenues and soft consumer demand, causing ramp-downs at some clients.",
+   "quote": "Sequential growth in Retail segment was primarily impacted by lower third-party revenues.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "segment": "Communications",
+   "text": "A challenging demand environment; AI productivity expectations are putting pressure on pricing and the delivery model.",
+   "quote": "Communications segment is witnessing a challenging demand environment with clients maintaining tight control over discretionary spend and prioritizing cost efficiency.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "segment": "Hi-Tech",
+   "text": "Impacted by lower third-party revenues and reduced spend at a few large clients because of budget cuts.",
+   "quote": "Hi-Tech segment was impacted by lower third-party revenues as well as reduced spend in a few large clients due to cost pressures emanating from budget cuts.",
+   "speaker": "Jayesh Sanghrajka"
+  }
+ ],
+ "metrics": [
+  {
+   "metric": "Revenue",
+   "value": "$5,145 mn",
+   "period": "Q2 FY27",
+   "context": "+1.2% QoQ and +1.5% YoY in constant currency; acquisitions added about 0.4% QoQ",
+   "quote": "Q2 revenues were $5,145 mn, an increase of 1.2% sequentially and 1.5% on YoY in constant currency terms.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "AI revenue share",
+   "value": "10.5%",
+   "period": "Q2 FY27",
+   "context": "Up from 8.2%; +29% QoQ",
+   "quote": "Q2 AI revenue is now 10.5% of total revenue with strong sequential growth of over 29%.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "Large deal TCV",
+   "value": "$5.2 bn, 62% net new",
+   "period": "Q2 FY27",
+   "context": "19 deals; second highest quarterly TCV in five years",
+   "quote": "We won 19 large deals in Q2 with a TCV of $5.2 bn, which is second highest quarterly TCV in the last five years. Of this, 62% was net new.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "H1 large deal TCV",
+   "value": "$8.8 bn",
+   "period": "H1 FY27",
+   "context": "+28% YoY, 62% net new",
+   "quote": "This takes H1's total large deal wins to $8.8 bn, which is a YoY growth of 28% with 62% net new.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "Operating margin",
+   "value": "21%",
+   "period": "Q2 FY27",
+   "context": "Down 0.1% QoQ",
+   "quote": "Q2 operating margins were at 21%, decline of 0.1% sequentially.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "Free cash flow",
+   "value": "$928 mn",
+   "period": "Q2 FY27",
+   "context": "113% of net profit",
+   "quote": "Free cash flow was at $928 mn, representing 113% of net profit",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "Utilization incl. trainees",
+   "value": "85.4%",
+   "period": "Q2 FY27",
+   "context": "+0.5% QoQ; excluding trainees 81.9%",
+   "quote": "Utilization, including trainees improved by 0.5%, sequentially to 85.4%",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "Attrition",
+   "value": "12.7%",
+   "period": "Q2 FY27",
+   "context": "vs 13% previous quarter",
+   "quote": "Attrition reduced to 12.7% versus 13% sequentially.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "Net headcount addition",
+   "value": "about 4,400",
+   "period": "Q2 FY27",
+   "context": "",
+   "quote": "Net headcount increased by about 4,400 employees.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "DSO",
+   "value": "64 days",
+   "period": "Q2 FY27",
+   "context": "Down 7 days YoY",
+   "quote": "DSO for the quarter was 64, down by seven days compared to DSO last year.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "Cash and equivalents",
+   "value": "$4.7 bn",
+   "period": "Q2 FY27",
+   "context": "Debt-free balance sheet",
+   "quote": "We ended the quarter with cash and cash equivalents at $4.7 bn and a debt-free balance sheet.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "EPS",
+   "value": "19.32, +8.7% YoY",
+   "period": "Q2 FY27",
+   "context": "H1 EPS 38.51, +11.7%",
+   "quote": "EPS for the quarter stood at `19.32, up 8.7% on a Y-on-Y basis.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "Interim dividend",
+   "value": "26 per share, +13%",
+   "period": "FY27",
+   "context": "vs last year",
+   "quote": "The Board has announced an interim dividend of `26, an increase of 13% compared to last year.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "Onsite mix",
+   "value": "22.6%",
+   "period": "Q2 FY27",
+   "context": "Down further",
+   "quote": "Onsite mix reduced further to 22.6%",
+   "speaker": "Jayesh Sanghrajka"
+  }
+ ],
+ "qa": [
+  {
+   "question": "Are the headwinds behind you, and can organic growth recover next year after a flat year?",
+   "answer": "Given strong AI growth, the mega-deal win and the pipeline, management feels the organic business will be in good shape next year.",
+   "asked_by": "Kumar Rakesh (BNP Paribas Mutual Fund)",
+   "answered_by": "Salil Parekh",
+   "q_quote": "Just to understand if the headwinds are still emerging or you think that we are largely past them?",
+   "a_quote": "we feel good that the organic business (Editor’s comment) will be in a good shape in next year"
+  },
+  {
+   "question": "What changed most in the guidance cut?",
+   "answer": "Three things: expected price increases did not materialise because of competitive intensity, volume growth was softer, and discretionary spend slowed in Retail and Hi-Tech.",
+   "asked_by": "Bryan Bergin (TD Cowen)",
+   "answered_by": "Jayesh Sanghrajka",
+   "q_quote": "can you unpack what may be most different, by like the largest drivers?",
+   "a_quote": "therefore, that pricing expansion that we are expecting at the beginning of the year has not materialized"
+  },
+  {
+   "question": "Will the net-new mega deal dilute margins during ramp-up, and does it involve asset or people takeover?",
+   "answer": "No real margin impact from the transition this year; some people takeover but no asset takeover.",
+   "asked_by": "Surendra Goyal (Citi)",
+   "answered_by": "Salil Parekh / Jayesh Sanghrajka",
+   "q_quote": "And does it also have any margin implications during the ramp up phase?",
+   "a_quote": "We do not see any real margin impact on the transition in this year at all on this one."
+  },
+  {
+   "question": "With wage hikes, amortisation and pricing pressure in H2, what keeps FY27 margins around the 21% midpoint?",
+   "answer": "A track record of steady margins while investing; H2 headwinds are partly offset by Project Maximus, and management is very confident in the guidance.",
+   "asked_by": "Jonathan Lee (Guggenheim)",
+   "answered_by": "Jayesh Sanghrajka",
+   "q_quote": "what would keep fiscal '27 margins above the 21% midpoint?",
+   "a_quote": "But at this point in time, for the year, we are very confident of the guidance that we have given."
+  },
+  {
+   "question": "Is pricing pressure broad-based, and what is assumed for H2?",
+   "answer": "Yes, it comes across clients and industries as AI productivity is passed on; the low end of guidance assumes similar to slightly worse pricing, the high end an improvement.",
+   "asked_by": "Ankur Rudra (JPMorgan)",
+   "answered_by": "Salil Parekh / Jayesh Sanghrajka",
+   "q_quote": "The pricing pressure you mentioned, is this broad-based across clients?",
+   "a_quote": "at the lower end of the guidance, we have assumed similarto slightly deterioration on the pricing. At the upper end, we have assumed improvement"
+  }
+ ],
+ "risks": [
+  {
+   "text": "Pricing pressure from competitive intensity and passing on AI-led productivity benefits.",
+   "quote": "Expectations for AI-led productivity commitments are increasing competitive intensity and reshaping commercial model.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "H2 is seasonally weaker, with furloughs and fewer working days.",
+   "quote": "as you know, we are entering the seasonally weaker part of the year",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "Macro and geopolitical uncertainty (Middle East conflict, inflation, tariffs) is extending decision cycles.",
+   "quote": "Middle East conflict, inflation and tariffs are constraining discretionary spend and extending decision cycles.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "An acquisition weighs about 50 bps on full-year margins, plus amortisation and compensation headwinds.",
+   "quote": "the acquisition that we have made will have 50 bps impact on our margins overall",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "Mortgage business may slow on rate-hike expectations.",
+   "quote": "Mortgage sector is expected to see a slowdown due to increased rate hike expectation.",
+   "speaker": "Jayesh Sanghrajka"
+  }
+ ],
+ "tone": [
+  {
+   "text": "Cautious on revenue: growth missed internal expectations and guidance was cut.",
+   "quote": "Revenue growth was below our expectations",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "Confident on the deal pipeline as a base for future growth.",
+   "quote": "deal signing during the period and a strong large deal pipeline with few mega deals provide a solid foundation for future growth",
+   "speaker": "Jayesh Sanghrajka"
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "tldr": [
+  {"text": "Sales rose 11.8% to INR1,61,000 million with gross margin up to 80.8%, but EBITDA grew only 4.8% (margin 29.3%) against a lenalidomide-boosted base.", "sources": ["n1", "n2", "n3"]},
+  {"text": "India was the standout: sales +17.3% to INR55,523 million, market share 8.6%, and volume growth of 6.7% vs IPM's 1.8%.", "sources": ["n42", "n9", "n10"]},
+  {"text": "US sales fell 8.2% to USD455 million on lenalidomide erosion, and Ilumya US slowed (partly execution); fixes plus the new psoriatic arthritis indication are expected to restore growth over the next few quarters.", "sources": ["n43", "n24", "n22"]},
+  {"text": "Reported PAT of INR19,885 million vs adjusted INR31,620 million, after litigation and Organon-related exceptional charges; more Organon costs are coming until the Q4 FY27 close.", "sources": ["n4", "n33", "n50"]},
+  {"text": "FY27 guidance held despite double-digit H1 growth; R&D, running below plan, should ramp up to meet full-year guidance.", "sources": ["n19", "n21"]}
+ ],
+ "management_commentary": [
+  {"text": "Gross margin improved YoY to 80.8% on better product mix and favourable currency; adjusted for lenalidomide, EBITDA growth outpaced revenue growth.", "sources": ["n31", "n32"]},
+  {"text": "Ilumya is now approved in the US for active psoriatic arthritis, with a soft launch in November and a full launch in the following months.", "sources": ["n34"]},
+  {"text": "Lerodalcibep (once-monthly PCSK9) was in-licensed from LIB Therapeutics for markets outside the US and China.", "sources": ["n35"]},
+  {"text": "Long-term Unloxcyt data showed complete responses in 34% of locally advanced and 17% to 21% of metastatic patients; management is confident in the new specialty launches.", "sources": ["n37", "n29"]},
+  {"text": "Under the US government agreement, Sun extends MFN pricing to state Medicaid, and Section 232 tariffs on innovative products are delayed for over 2 years.", "sources": ["n38"]},
+  {"text": "India growth is attributed to brand building, field-force expansion, more prescribers and launches ahead of competition.", "sources": ["n60", "n30"]},
+  {"text": "Organon integration planning is on plan, with most regulatory approvals secured; financing cost should be roughly in line with Organon's weighted average cost of debt.", "sources": ["n39", "n58"]}
+ ],
+ "guidance": [
+  {"text": "Sticking to the FY27 revenue guidance given at the start of the year.", "sources": ["n19"]},
+  {"text": "Organon acquisition on track to close in Q4 FY27; acquisition-related exceptional costs continue until closing, some back-ended.", "sources": ["n20", "n50"]},
+  {"text": "R&D spend should ramp up significantly so that the full-year R&D guidance is met.", "sources": ["n21"]},
+  {"text": "Ilumya US expected to return to typical growth over the next few quarters; its loss of exclusivity is not in the foreseeable future.", "sources": ["n22", "n23"]},
+  {"text": "Lerodalcibep is in pre-launch in Europe, where country pricing and reimbursement typically take 6 to 12 months; it is seen as the next important specialty product ex-US and ex-China.", "sources": ["n51", "n52"]}
+ ],
+ "segment_performance": [
+  {"segment": "India formulations", "notes": "INR55,523 million, +17.3%; broad-based across therapy areas; 15 new launches.", "sources": ["n42", "n13"]},
+  {"segment": "US", "notes": "USD455 million, -8.2% YoY, largely due to lenalidomide erosion.", "sources": ["n43"]},
+  {"segment": "Global Innovative Medicines", "notes": "USD356 million, +6.9%, 21.1% of sales; slowed by Ilumya in the US.", "sources": ["n41"]},
+  {"segment": "Emerging Markets", "notes": "USD350 million, +7.6% (7.4% in constant currency); Ilumya a growth driver.", "sources": ["n44"]},
+  {"segment": "Rest of World", "notes": "USD241 million, higher than Q2 last year.", "sources": ["n45"]}
+ ],
+ "key_metrics": [
+  {"metric": "Sales", "value": "INR1,61,000 million, +11.8%", "period": "Q2 FY27", "context": "vs Q2 FY26", "sources": ["n1"]},
+  {"metric": "Gross margin", "value": "80.8%", "period": "Q2 FY27", "context": "Higher YoY", "sources": ["n2"]},
+  {"metric": "EBITDA", "value": "INR47,439 million, +4.8%", "period": "Q2 FY27", "context": "Margin 29.3%, lower YoY due to lenalidomide base", "sources": ["n3"]},
+  {"metric": "Reported PAT", "value": "INR19,885 million", "period": "Q2 FY27", "context": "Adjusted PAT INR31,620 million", "sources": ["n4"]},
+  {"metric": "EPS", "value": "INR8.3", "period": "Q2 FY27", "context": "Per share", "sources": ["n5"]},
+  {"metric": "Effective tax rate", "value": "28.3%", "period": "Q2 FY27", "context": "vs 24.7% in Q2 FY26", "sources": ["n6"]},
+  {"metric": "Net cash", "value": "USD3.3 billion", "period": "Q2 FY27", "context": "Consolidated", "sources": ["n7"]},
+  {"metric": "H1 sales", "value": "INR3,12,836 million, +11%", "period": "H1 FY27", "context": "H1 EBITDA INR91,616 million, margin 29.1%", "sources": ["n8"]},
+  {"metric": "US sales", "value": "USD455 million, -8.2%", "period": "Q2 FY27", "context": "Up 6.5% QoQ", "sources": ["n12"]},
+  {"metric": "India market share", "value": "8.6%", "period": "MAT September '26", "context": "vs 8.3% previous period; rank number 1", "sources": ["n9"]},
+  {"metric": "India volume growth", "value": "6.7%", "period": "Q2 FY27", "context": "vs IPM growth of 1.8%", "sources": ["n10"]},
+  {"metric": "R&D spend", "value": "INR7,784 million, 4.8% of sales", "period": "Q2 FY27", "context": "Innovative R&D 32.4% of total; below intended spend", "sources": ["n11"]},
+  {"metric": "Ophthalmology products recalled", "value": "11", "period": "Q2 FY27", "context": "Voluntary recall from the Assam plant", "sources": ["n46"]}
+ ],
+ "notable_qa": [
+  {"question": "What is driving the Ilumya slowdown in the US, and is it saturation or execution?", "answer": "A mix: partly the market, partly execution; interventions are in place and, with the psoriatic arthritis launch, should restore typical growth over the next few quarters.", "asked_by": "Kunal Dhamesha (Macquarie Capital); Bino Pathiparampil (Elara Capital)", "answered_by": "Richard Ascroft", "sources": ["n14", "n15"]},
+  {"question": "With H1 growth in double digits, will FY27 guidance be raised?", "answer": "No, the company is sticking to the guidance given at the beginning of the year.", "asked_by": "Kunal Dhamesha (Macquarie Capital)", "answered_by": "Kirti Ganorkar", "sources": ["n16"]},
+  {"question": "Has the regulator asked Sun to stop ophthalmic production at its Assam plant?", "answer": "Management would not comment on media reports, but confirmed a voluntary recall of ophthalmology products and a temporary manufacturing halt, with remedial action under way.", "asked_by": "Vishal Manchanda (Systematix)", "answered_by": "Kirti Ganorkar", "sources": ["n47"]},
+  {"question": "How does India growth split between volume, new products and pricing?", "answer": "Broad-based across therapy areas; about 50% to 60% from volume plus new products, the rest from pricing.", "asked_by": "Kunal Dhamesha (Macquarie Capital)", "answered_by": "Kirti Ganorkar", "sources": ["n17"]},
+  {"question": "Will there be more Organon-related exceptional expenses?", "answer": "Yes; acquisition costs continue until day 1, some back-ended, which is normal for a deal of this size.", "asked_by": "Juhi Kumari (Narnolia Financial Services)", "answered_by": "Jayashree Satagopan / Dilip Shanghvi", "sources": ["n48"]},
+  {"question": "When will Leqselvi and Unloxcyt contribute meaningfully?", "answer": "Management is confident in both; NCCN preferred status and long-term data are catalysts, and share is improving month over month.", "asked_by": "Neha Manpuria (Bank of America)", "answered_by": "Richard Ascroft", "sources": ["n18"]}
+ ],
+ "risks": [
+  {"text": "Ilumya US slowdown, partly due to execution, weighed on Innovative Medicines growth.", "sources": ["n24"]},
+  {"text": "Lenalidomide erosion pushed US sales down 8.2% YoY.", "sources": ["n25"]},
+  {"text": "Voluntary recall of 11 ophthalmology products and a temporary manufacturing halt at the Assam plant.", "sources": ["n53"]},
+  {"text": "More one-time Organon costs will hit exceptional items until closing, and the deal is still subject to closing conditions.", "sources": ["n54", "n28"]},
+  {"text": "A higher tax rate and exceptional charges depressed reported profit.", "sources": ["n27"]},
+  {"text": "R&D running below plan; India volume growth sustainability and pipeline outcomes are uncertain.", "sources": ["n26", "n55", "n56"]}
+ ],
+ "sentiment": {"score": 0.35, "label": "cautiously positive", "rationale": "Management is confident on the specialty launches and calls India growth healthy, but guidance was held rather than raised, Ilumya US slowed and the Assam recall adds uncertainty.", "sources": ["n29", "n30", "n19", "n24", "n53"]}
+}

@@ -1,0 +1,70 @@
+{
+ "tldr": [
+  {"text": "Balance sheet momentum: deposits +18.8% YoY (4 pp from the special FCNR window), AUM +15.3%, and retail disbursements above Rs 90,000 crores vs Rs 76,000 crores in Q1.", "sources": ["n1", "n4", "n5"]},
+  {"text": "NIM fell to 3.32, but management says margins have bottomed and should trend upward from next quarter as about 70% floating loans reprice after the October rate hike.", "sources": ["n11", "n19", "n20"]},
+  {"text": "Asset quality stays pristine: GNPA 1.11% (13 bps lower YoY), credit cost 44 bps, ROA 1.8%; PAT growth about 12.7% excluding trading gains.", "sources": ["n7", "n8", "n9", "n10"]},
+  {"text": "LCR at 113% is near the bottom of the 110-120 target band after one-off deposit outflows, so the retail liability franchise is the key watch-point.", "sources": ["n43", "n53", "n57"]},
+  {"text": "Leadership transition: Anup Bagchi takes over from Sashidhar Jagdishan and will present his strategy in about a month; Deputy MD Kaizad Bharucha retires early by December.", "sources": ["n34", "n56", "n70"]}
+ ],
+ "management_commentary": [
+  {"text": "Macro backdrop better than expected, with Q2 FY27 GDP growth beating expectations and robust retail consumption.", "sources": ["n30"]},
+  {"text": "Liability franchise building: about 1.7 million new liability relationships in Q2, 25% more than Q1; retail CASA growth improved to about 11.2% YoY from 9% a year ago.", "sources": ["n31", "n3"]},
+  {"text": "Retail deposit share was masked by outflows of large inherited and leveraged FCNR deposits and some government/MSME deposits; the underlying momentum is described as encouraging.", "sources": ["n35", "n28"]},
+  {"text": "Operating rigor cut service delivery turnaround times by 30%, and AI is being embedded in core operations (Edge Security, AI conversational banking, AI collections bot).", "sources": ["n32", "n33"]},
+  {"text": "Growth mix is shifting to retail and MSME in a calibrated way, without exiting corporate relationships; ROA is comparable across wholesale and retail.", "sources": ["n63", "n64"]},
+  {"text": "Slippages are improving across most portfolios rather than from mix, and the credit environment remains benign.", "sources": ["n65", "n62"]},
+  {"text": "Liquidity is described as extremely comfortable despite a low LCR, and deposit headroom remains in more than 54% of the 765 districts served.", "sources": ["n69", "n67"]},
+  {"text": "Time deposits had to replace about INR2.6 lakh crores of borrowing maturities of the erstwhile HDFC Limited, weighing on the CASA mix.", "sources": ["n66"]}
+ ],
+ "guidance": [
+  {"text": "Margins are at the bottom, with the trajectory upward from next quarter; net of the full-quarter FCNR cost, the outlook is neutral to positive.", "sources": ["n19", "n21"]},
+  {"text": "The October 25 bps repo increase should largely be factored into the roughly 70% floating book by December.", "sources": ["n20"]},
+  {"text": "Retail back-book repricing (20% to 30% of the retail book runs off each year) supports margins as retail and MSME volumes grow.", "sources": ["n22"]},
+  {"text": "LCR is to be run between 110 and 120, and held around that level to keep growing.", "sources": ["n53"]},
+  {"text": "The retail share of deposits is expected to rise as the branch network matures and non-deposit funding strategies are used.", "sources": ["n23"]},
+  {"text": "Headcount stays flat with a shift to frontline roles, likely rising in three to four years.", "sources": ["n54"]},
+  {"text": "New leadership to set out a strategy for core liability momentum and the LCR glide path, with an analyst presentation in about a month.", "sources": ["n55", "n56"]}
+ ],
+ "segment_performance": [
+  {"segment": "Retail assets", "notes": "Disbursements crossed Rs 90,000 crore in Q2 FY27 vs Rs 76,000 crore in Q1; credit card issuances of 1.4 million, up nearly 19% QoQ.", "sources": ["n37", "n38"]},
+  {"segment": "MSME / business banking", "notes": "MSME EOP loan growth of 23.5% YoY (vs 17% to 18% in recent quarters); business banking +28% YoY, helped by Rs 41,000 crores of ECLGS 5.0 disbursals.", "sources": ["n39", "n40", "n6"]},
+  {"segment": "Corporate banking", "notes": "+2.8% QoQ and about 16.4% YoY, slightly behind peers as the bank balances growth with returns.", "sources": ["n41"]},
+  {"segment": "Agriculture", "notes": "Kharif sowing fell only about 1.5% or 2% despite a monsoon shortfall; agri gross NPA largely constant since June.", "sources": ["n42"]},
+  {"segment": "Bancassurance", "notes": "Draft insurance norms imply a high cut in commission rates; offsets could come from persistency, volumes and cost restructuring.", "sources": ["n72"]},
+  {"segment": "Priority sector lending", "notes": "Aggregate PSL achievement about 50%, but short on the small and marginal farmer sub-target.", "sources": ["n73"]}
+ ],
+ "key_metrics": [
+  {"metric": "Deposit growth", "value": "18.8% YoY", "period": "Q2 FY27", "context": "Includes a 4 percentage point lift from the special FCNR (B) window", "sources": ["n1"]},
+  {"metric": "CASA growth", "value": "about 10.8%", "period": "Q2 FY27", "context": "Retail CASA about 11.2% YoY", "sources": ["n2", "n3"]},
+  {"metric": "Total AUM growth", "value": "15.3% YoY", "period": "Q2 FY27", "context": "Includes a 1.9% impact of FCNR (B) leverage", "sources": ["n4"]},
+  {"metric": "Retail disbursements", "value": "over Rs 90,000 crores", "period": "Q2 FY27", "context": "vs Rs 76,000 crores in Q1", "sources": ["n5"]},
+  {"metric": "Net interest margin", "value": "3.32", "period": "Q2 FY27", "context": "Management says margins are at the bottom", "sources": ["n11"]},
+  {"metric": "Cost of funds", "value": "about 4.4%", "period": "Q2 FY27", "context": "Flat QoQ due to FCNR deposit mix", "sources": ["n12"]},
+  {"metric": "Gross NPA", "value": "1.11%", "period": "Q2 FY27", "context": "13 bps lower YoY", "sources": ["n7"]},
+  {"metric": "Credit cost", "value": "44 basis points", "period": "Q2 FY27", "context": "Risk weights to total assets at 69%", "sources": ["n8"]},
+  {"metric": "ROA", "value": "1.8%", "period": "Q2 FY27", "context": "In the bank's long-run range", "sources": ["n9"]},
+  {"metric": "PAT growth ex trading gains", "value": "approximately 12.7%", "period": "Q2 FY27", "context": "Excluding trading gains", "sources": ["n10"]},
+  {"metric": "LCR", "value": "113%", "period": "Q2 FY27", "context": "Target range 110-120", "sources": ["n43"]},
+  {"metric": "ECLGS 5.0 disbursals", "value": "Rs 41,000 crores", "period": "Q2 FY27", "context": "Highest across all banks", "sources": ["n6"]},
+  {"metric": "Floating-rate loans", "value": "approximately 70%", "period": null, "context": "Share of total loan book", "sources": ["n13"]},
+  {"metric": "Cost to assets", "value": "about 1.74, 1.73", "period": null, "context": "Low relative to peers", "sources": ["n44"]},
+  {"metric": "Retail CASA ratio", "value": "late 40s", "period": null, "context": "Stable over a long period", "sources": ["n45"]}
+ ],
+ "notable_qa": [
+  {"question": "How will margins move next quarter with the full-quarter FCNR cost?", "answer": "Most of the floating book reprices for the October hike by December; net of the FCNR headwind, margins are neutral to positive and at the bottom.", "asked_by": "Rikin Shah (IIFL Capital)", "answered_by": "Srinivasan Vaidyanathan", "sources": ["n18"]},
+  {"question": "Why did margins fall as much as at peers growing corporate loans faster, and why are funding costs up?", "answer": "Cost of funds stayed flat because the FCNR time-deposit mix offset back-book repricing; the retail back-book effect should show in coming quarters.", "asked_by": "Kunal Shah (Citi)", "answered_by": "Srinivasan Vaidyanathan / Kaizad Bharucha", "sources": ["n17"]},
+  {"question": "When will the retail deposit share start rising again?", "answer": "Maturing branch distribution will lift it; one-off outflows of large inherited and leveraged deposits masked momentum this quarter.", "asked_by": "Mahrukh Adajania (Tara Capital Partners)", "answered_by": "Sashidhar Jagdishan", "sources": ["n15"]},
+  {"question": "Will LCR at 113% constrain loan growth if deposits stay weak?", "answer": "The bank needs to hold LCR around its target band to keep growing; the draft insurance commission cut is also a high impact in its current form.", "asked_by": "Ankit Bihani (Nomura)", "answered_by": "Srinivasan Vaidyanathan", "sources": ["n51"]},
+  {"question": "Is the industry earning above its cost of equity at current spreads, given CASA never recovered?", "answer": "For HDFC Bank the CASA opportunity is not capped, but household savings are shifting structurally and continuous balance-sheet adjustments may be needed.", "asked_by": "Chintan (Autonomous)", "answered_by": "Srinivasan Vaidyanathan / Sashidhar Jagdishan", "sources": ["n50"]},
+  {"question": "Is the drought affecting the agri or small-business books?", "answer": "Sowing fell only marginally and agri gross NPA is largely constant since June; no deterioration seen.", "asked_by": "Mahrukh Adajania (Tara Capital Partners)", "answered_by": "Kaizad Bharucha", "sources": ["n16"]}
+ ],
+ "risks": [
+  {"text": "Margin pressure: asset repricing ran ahead of funding costs, and the full-quarter FCNR cost is a headwind next quarter.", "sources": ["n24"]},
+  {"text": "LCR did not improve because one-off deposit outflows forced reliance on non-retail deposits with lower LCR cover.", "sources": ["n57", "n25"]},
+  {"text": "A structural shift in household savings is shrinking low-cost CASA accretion across the system.", "sources": ["n58"]},
+  {"text": "Draft insurance norms would significantly cut bancassurance commissions.", "sources": ["n59"]},
+  {"text": "Leadership churn: new CEO plus the Deputy MD's early retirement by December.", "sources": ["n61"]},
+  {"text": "Monsoon shortfall is a watch-point for agri; corporate growth trails peers; small and marginal farmer PSL shortfall.", "sources": ["n26", "n27", "n60"]}
+ ],
+ "sentiment": {"score": 0.3, "label": "cautiously positive", "rationale": "Management calls underlying momentum encouraging and asset quality pristine, and sees margins at the bottom, but liability growth, LCR and a leadership transition are open questions.", "sources": ["n28", "n29", "n19", "n57", "n61"]}
+}

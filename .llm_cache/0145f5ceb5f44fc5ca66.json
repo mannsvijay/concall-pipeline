@@ -1,0 +1,164 @@
+{
+ "commentary": [
+  {
+   "text": "The margin profile of the large and mega deals signed, and of those in the pipeline, is similar to past deals; the company has been disciplined on returns.",
+   "quote": "So on the large deal signed, the margin profile is similar to what we have signed.",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "AI revenue is new revenue, which management sees as offsetting AI-driven productivity deflation in the legacy book.",
+   "quote": "So the revenue of 10.5% AI, we are sharing is new revenue.",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "AI productivity deflation is seen as finite, while AI growth is secular.",
+   "quote": "at the end, it is a finite period. It is not an ongoing thing",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "AI forms part of almost every large transaction Infosys is pursuing.",
+   "quote": "the AI is forming part of almost every large transaction that we are looking at today",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Topaz Fabric offers clients 15 foundation models to choose from for token-efficient, sovereign deployments.",
+   "quote": "We have the ability in that Topaz Fabric where we have 15 different foundation models where a client can choose different foundation models",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Infosys sees a $300 bn addressable AI market over several years across six areas (the Hexagon).",
+   "quote": "we see the addressable market of $300 bn over the next several years in six broad areas",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "No pattern of clients insourcing more because of AI.",
+   "quote": "So we do not see a pattern that more insourcing is happening because of the AI.",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Some peers are pricing more aggressively on multi-year AI productivity assumptions, while Infosys is being more disciplined.",
+   "quote": "there is definitely some of our peers who are putting, I would say, more intense effort into the pricing pressure",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Deal-to-revenue conversion ratio is stable, and parts of the portfolio have already absorbed AI productivity impacts.",
+   "quote": "So we feel quite good that the conversion ratio is stable and the productivity while it is going on, at least some part of the portfolio has already witnessed it.",
+   "speaker": "Salil Parekh"
+  }
+ ],
+ "guidance": [
+  {
+   "text": "The large portion of the impact from the European manufacturing client will come in Q4.",
+   "quote": "So Sandeep, yes, the large portion of the impact will come in Q4, which is what we had clarified.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "Management is positive on the next financial year, citing AI growth, the mega deal and the pipeline.",
+   "quote": "we feel pretty positive as we look out into the next financial year",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Campus recruitment of 8,000 in the quarter and 20,000 for the full year.",
+   "quote": "continued focus on recruitment at college, 8,000 in the quarter and 20,000 for the full year",
+   "speaker": "Salil Parekh"
+  }
+ ],
+ "segments": [],
+ "metrics": [
+  {
+   "metric": "AI revenue share (first disclosed)",
+   "value": "5.5%",
+   "period": "Q3 of last year",
+   "context": "Proxy for YoY AI growth vs 10.5% now",
+   "quote": "the first number that we had published was on our AI Day for Q3 of last year, which was 5.5%",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "Offshoring + exited deal impact",
+   "value": "1.8% to 2%",
+   "period": "FY27",
+   "context": "Combined drag on full-year growth",
+   "quote": "We had called out that both of them put together would roughly mean 1.8% to 2% for the year.",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "metric": "AI addressable market",
+   "value": "$300 bn",
+   "period": "next several years",
+   "context": "Across six areas",
+   "quote": "we see the addressable market of $300 bn over the next several years in six broad areas",
+   "speaker": "Salil Parekh"
+  }
+ ],
+ "qa": [
+  {
+   "question": "How do the margins of AI revenue and the new mega deals compare with the rest of the portfolio?",
+   "answer": "Large and mega deal margins are similar to the past; AI margins are not disclosed, but pricing on AI deals is good and overall margin guidance is comfortable.",
+   "asked_by": "Ankur Rudra (JPMorgan)",
+   "answered_by": "Salil Parekh",
+   "q_quote": "How is that versus a rest of the portfolio now that it is grown to 10%.",
+   "a_quote": "On the AI revenue, we do not share externally the margin. Having said that, we are getting good pricing on those deals."
+  },
+  {
+   "question": "Can AI revenue growth eventually offset deflation in the legacy book, as digital did?",
+   "answer": "Yes, that is how management sees it: AI revenue is new revenue growing strongly, while productivity deflation is finite.",
+   "asked_by": "Vibhor Singhal (Nuvama Institutional Equities)",
+   "answered_by": "Salil Parekh",
+   "q_quote": "is it the right way to look at this AI revenue as a new revenue, which basically keeps on adding up and can possibly mitigate the deflation in the existing legacy book",
+   "a_quote": "So I think like how you described the approach is exactly how the evolution of the market."
+  },
+  {
+   "question": "Is pricing competition broad-based or driven by a few aggressive players?",
+   "answer": "Both: some peers are pricing more intensely on multi-year AI productivity assumptions, but pressure is also broad; Infosys prices on productivity it can actually realise.",
+   "asked_by": "Vibhor Singhal (Nuvama Institutional Equities)",
+   "answered_by": "Salil Parekh",
+   "q_quote": "is it a pricing competition that we have seen across the board, across the deals and across the type of deals?",
+   "a_quote": "I think we are being a little bit more disciplined in what we can see, that the benefit of the productivity can be realized as opposed to just imagining what can be realized"
+  },
+  {
+   "question": "Why are Infosys results weaker than peers such as Accenture?",
+   "answer": "Infosys has had consistent, if low, organic growth every year, unlike peers with swings; higher offshoring and walking away from uneconomic deals also weighed.",
+   "asked_by": "Keith Bachman (BMO & Company)",
+   "answered_by": "Salil Parekh / Jayesh Sanghrajka",
+   "q_quote": "what is leading to Infosys having weaker results than a company like Accenture?",
+   "a_quote": "we have had a consistent even if low growth, but growth every year organic YoY, whereas some of our peers have had years which have been negative and positive"
+  },
+  {
+   "question": "Is AI making clients insource more work?",
+   "answer": "No pattern of more insourcing because of AI; in some cases clients want Infosys to take on work they used to do internally.",
+   "asked_by": "Keith Bachman (BMO & Company)",
+   "answered_by": "Salil Parekh",
+   "q_quote": "the advent of AI, is it making it easier to take more deals in-house rather than going to third-party providers like yourself?",
+   "a_quote": "So we do not see a pattern that more insourcing is happening because of the AI."
+  }
+ ],
+ "risks": [
+  {
+   "text": "Competitors pricing aggressively on long-dated AI productivity assumptions.",
+   "quote": "So there, small changes in assumptions could make big differences in year three, four and five.",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "The European manufacturing client ramp-down hits mostly in Q4 and may carry into next year.",
+   "quote": "the large portion of the impact will come in Q4",
+   "speaker": "Jayesh Sanghrajka"
+  },
+  {
+   "text": "Legacy contracts not yet renewed still face AI productivity pass-through.",
+   "quote": "If it is not happened, it is not.",
+   "speaker": "Salil Parekh"
+  }
+ ],
+ "tone": [
+  {
+   "text": "Strongly positive on AI positioning.",
+   "quote": "So all-in-all, I feel it is probably the most comprehensive AI approach that there is.",
+   "speaker": "Salil Parekh"
+  },
+  {
+   "text": "Upbeat closing view of the future.",
+   "quote": "So all of that put together gives us a pretty strong feeling about what we see in the future with our business.",
+   "speaker": "Salil Parekh"
+  }
+ ]
+}
