@@ -11,6 +11,26 @@ line traces back to a verbatim quote. Each summary goes out over a WebSocket and
  retries, rate limit          speaker turns, XBRL meta
 ```
 
+![UI](docs/ui.png)
+
+## Sample outputs (in `samples/`)
+
+| Company | Sector | Call | Tone | Grounded notes | Folder |
+|---|---|---|---|---|---|
+| HDFC Bank | Banking | Q2 FY27 · 17 Oct 2026 | cautiously positive | 73 | `samples/HDFCBANK-Q2FY27/` |
+| Infosys | IT Services | Q2 FY27 · 23 Oct 2026 | neutral | 74 | `samples/INFY-Q2FY27/` |
+| Sun Pharma | Pharma | Q2 FY27 · 30 Oct 2026 | cautiously positive | 62 | `samples/SUNPHARMA-Q2FY27/` |
+
+Each folder has the raw transcript PDF, the cleaned speaker-tagged text, `summary.json` and `summary.md`.
+On first start, the UI loads these samples so it is not empty (`SEED_SAMPLES=false` turns this off).
+
+How the samples were produced: the machine I built this on had no outbound access to NSE, BSE or any LLM API.
+So the three transcripts were downloaded from the companies' IR pages and run through the **unchanged pipeline**
+(`tools/offline_samples.py`) with `CachedLLM` in relay mode: the pipeline wrote each map/reduce prompt to
+disk, Claude answered it, and the pipeline then ran its normal grounding checks, rendering and storage on those answers.
+The answers are kept in `.llm_cache/`, so `python tools/offline_samples.py ...` reproduces the samples exactly,
+with no API key. With a key set, `python -m concall up` / `backfill` run the same code against a live provider.
+
 ## Quick start
 
 ```bash
@@ -35,7 +55,8 @@ python -m concall process-pdf some_transcript.pdf --company TCS      # run stage
 python -m concall poll-once -v                                       # one detection cycle, prints what it found
 python -m concall export-samples INFY-Q2FY26 HDFCBANK-Q2FY26 SUNPHARMA-Q2FY26   # copy outputs into samples/
 python examples/ws_client.py                                         # example downstream subscriber
-pytest -q                                                            # 14 tests, no network or API key needed
+python tools/offline_samples.py INFY=infy.pdf@<url> ...               # rebuild samples/ from local PDFs (uses .llm_cache)
+pytest -q                                                            # 15 tests, no network or API key needed
 ```
 
 ## Layout
@@ -55,6 +76,7 @@ concall/
   summarize/mapreduce.py map, verify, select, reduce, verify
   summarize/grounding.py quote and number verification
   summarize/render.py  JSON -> Markdown
+  summarize/cache.py   disk cache for LLM responses (no paying twice on re-runs) + offline relay mode
   pipeline.py          one filing end-to-end
   watcher.py           unattended poll loop + worker queue + backfill
   store.py             SQLite state + 3-level de-duplication
@@ -62,6 +84,7 @@ concall/
 companies.yaml         9 companies: banks, IT, auto, pharma, capital goods, consumer
 samples/               sample outputs (raw PDF, clean transcript, JSON, Markdown)
 tests/                 unit + end-to-end tests (synthetic fixture PDF, scripted fake LLM)
+tools/offline_samples.py  build samples/ from local PDFs through the full pipeline
 ```
 
 ## Design decisions & trade-offs
@@ -90,6 +113,12 @@ and quarter, or a shingle-Jaccard similarity above 0.8 against that company's ea
 copy is recorded in `also_filed_on` instead of being summarised again. A per-company lock stops the NSE and BSE
 copies from racing past the check when both arrive in the same poll.
 
+**Speaker formats.** Real transcripts label speakers in at least three ways: `Name: text` on one line (Sun Pharma),
+`Name:` alone on its own line (HDFC Bank), and the bare name with no colon (Infosys). The extractor handles all three.
+For the bare-name style, it takes candidate names from the participants list on page 1 and only accepts them after the
+Moderator has opened the call. All-caps headings such as `MANAGEMENT:` are not treated as speakers. The call date is read from
+the raw first page, because running headers (where the date usually sits) are stripped from the body text.
+
 **Long transcripts: map, verify, select, reduce.** Transcripts run 15-40+ pages, so they are chunked on speaker
 turns (about 5k tokens each, never cutting a turn, with the last short turn carried over so a question stays
 with its answer). Each chunk is *mapped* in parallel into typed notes. If the notes are still too big for one
@@ -105,6 +134,8 @@ the notes are what makes grounding checkable.
 3. Every final claim must cite existing note IDs, and every number in it must appear in the cited notes.
 4. The select step only returns IDs. It cannot rewrite text, so it cannot introduce claims.
 5. The evidence attached to the output comes from the verified notes, never from the reduce output itself.
+
+Names that contain digits (GLP-1, PCSK9, IL-23) and period labels (Q2 FY27, H1) are not treated as figures.
 
 Anything that fails is dropped and counted (`pipeline.notes_dropped_ungrounded`, `claims_dropped_ungrounded`), so
 you can see how often the model tried to invent something. Temperature is 0.
@@ -146,6 +177,10 @@ JSON with one repair retry. Concurrency is capped (default 2) for free-tier rate
 - **Multi-column PDFs:** the 2-column case is handled; 3+ columns or tables-as-text may read out of order.
 - OCR needs tesseract installed. OCR'd text is noisier, so more notes get dropped as unverifiable.
 - Retries: a failed filing is retried on later polls (max 3 attempts), but only while it is inside the lookback window.
+
+- Exchange endpoints were written against the documented and observed NSE/BSE response shapes, but they could not
+  be exercised live from the build machine. The samples were run from company-IR PDFs instead (see above). `poll-once -v` is the
+  first thing to run on a normal connection.
 
 ## What I'd do with more time
 
